@@ -1,1 +1,1 @@
-Welcome to the developer wiki!
+* https://github.com/libre-fm/developer/wiki/Libre.fm-fundamentals
