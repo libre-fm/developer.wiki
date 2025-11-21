@@ -28,6 +28,10 @@ These need to be 32 characters in length, **but are not checked beyond that.** P
 
 If you're making a new client and you need a client code, please get in touch. If you already have one from elsewhere, let us know.
 
+## Streaming music
+
+Libre.fm initially set out to provide streaming services for libre/free/openly licensed music. Sadly the people who were providing the music have vanished and streaming Ogg Vorbis in a browser has moved on now. I'd like to bring it back someday, but not a priority for now.
+
 ## "AI" policy
 
 Nope. We don't want it, we don't accept it. Anything that looks like automated scraping is blocked.
