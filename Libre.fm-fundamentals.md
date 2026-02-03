@@ -22,7 +22,7 @@ Indeed, many Libre.fm users have historically been able to edit their `/etc/host
 
 ## API keys
 
-These need to be 32 characters in length, **but are not checked beyond that.** Please feel free to make up something unique about your project and use that. 
+These need to be 32 characters in length, **but are not checked beyond that.** Please feel free to make up something unique about your project and use that. Let us know so we can add it to the client codes list.
 
 ## Client codes
 
