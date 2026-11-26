@@ -1,1 +1,1 @@
-* https://github.com/libre-fm/developer/wiki/Libre.fm-fundamentals
+* https://codeberg.org/libre-fm/developer/wiki
